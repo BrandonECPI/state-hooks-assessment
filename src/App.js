@@ -1,6 +1,5 @@
 import React from 'react';
 import './App.css';
-import Welcome from './components/Welcome';
 import Counter from './components/Counter';
 import FormInput from './components/FormInput';
 import TodoList from './components/TodoList';
